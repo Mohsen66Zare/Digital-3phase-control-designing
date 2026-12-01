@@ -67,7 +67,7 @@ GenerateClassCluster=0
 DocumentUniqueId=VNPKUFND
 
 [Document2]
-DocumentPath=Temp.SchDoc
+DocumentPath=Power_and_AC_side.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
