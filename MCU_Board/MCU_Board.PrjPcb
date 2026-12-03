@@ -67,40 +67,6 @@ GenerateClassCluster=0
 DocumentUniqueId=VNPKUFND
 
 [Document2]
-DocumentPath=Power_and_AC_side.SchDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=2
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=All Nets
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=RSYEPGQI
-
-[Document3]
-DocumentPath=Power_and_AC_side.PcbDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=INEJEQVO
-
-[Document4]
 DocumentPath=MCU_control_and_monitoring.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -117,7 +83,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=XBSEUJXR
 
-[Document5]
+[Document3]
 DocumentPath=Library\HT7A6322.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -134,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=GPFOWYEB
 
-[Document6]
+[Document4]
 DocumentPath=C:\Users\Public\Documents\Altium\Digital phase control_3phase\Library\HT7A6322.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -151,7 +117,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=NYRLSEJI
 
-[Document7]
+[Document5]
 DocumentPath=Digital phase control_3phase.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1207,9 +1173,9 @@ GlobalIndexSortLocation=0
 
 [PrjClassGen]
 CompClassManualEnabled=1
-CompClassManualRoomEnabled=0
+CompClassManualRoomEnabled=1
 NetClassAutoBusEnabled=1
-NetClassAutoCompEnabled=0
+NetClassAutoCompEnabled=1
 NetClassAutoNamedHarnessEnabled=0
 NetClassManualEnabled=1
 NetClassSeparateForBusSections=0

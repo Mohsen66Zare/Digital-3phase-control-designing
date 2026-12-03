@@ -1,0 +1,8 @@
+[ProjectGroup]
+Version=1.0
+
+[Project1]
+ProjectPath=MCU_Board\MCU_Board.PrjPcb
+
+[Project2]
+ProjectPath=Power_Board\Power_Board.PrjPcb
