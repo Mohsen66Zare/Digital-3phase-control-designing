@@ -1,0 +1,520 @@
+Removed Member From Class: ClassName=J13_Nets Member=ADC0_L1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=ADC0_L1
+Removed Member From Class: ClassName=U1_Nets Member=ADC0_L1
+Removed Member From Class: ClassName=J13_Nets Member=ADC0_L2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=ADC0_L2
+Removed Member From Class: ClassName=U1_Nets Member=ADC0_L2
+Removed Member From Class: ClassName=J13_Nets Member=ADC0_L3
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=ADC0_L3
+Removed Member From Class: ClassName=U1_Nets Member=ADC0_L3
+Removed Member From Class: ClassName=J13_Nets Member=OverTempRelay
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=OverTempRelay
+Removed Member From Class: ClassName=U1_Nets Member=OverTempRelay
+Removed Member From Class: ClassName=J13_Nets Member=OverUnderRelay
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=OverUnderRelay
+Removed Member From Class: ClassName=U1_Nets Member=OverUnderRelay
+Removed Member From Class: ClassName=IC1_Nets Member=PB3
+Removed Member From Class: ClassName=J5_Nets Member=PB3
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=PB3
+Removed Member From Class: ClassName=U1_Nets Member=PB3
+Removed Member From Class: ClassName=IC1_Nets Member=PB4
+Removed Member From Class: ClassName=J5_Nets Member=PB4
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=PB4
+Removed Member From Class: ClassName=U1_Nets Member=PB4
+Removed Member From Class: ClassName=IC1_Nets Member=PB5
+Removed Member From Class: ClassName=J5_Nets Member=PB5
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=PB5
+Removed Member From Class: ClassName=U1_Nets Member=PB5
+Removed Member From Class: ClassName=J13_Nets Member=UnbalanceRelay
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=UnbalanceRelay
+Removed Member From Class: ClassName=U1_Nets Member=UnbalanceRelay
+Added Component: Designator=C10(Cap electrolitic radial 4x7-1.5)
+Add component (AddParameter): Name = "Inflow"; Value = "3519"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Dip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "10V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Electrolyte"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100u"; VariantName = "[No Variations]"
+Added Component: Designator=C11(Cap electrolitic radial 4x7-1.5)
+Add component (AddParameter): Name = "Inflow"; Value = "3519"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Dip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "10V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Electrolyte"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100u"; VariantName = "[No Variations]"
+Added Component: Designator=C12(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22pF"; VariantName = "[No Variations]"
+Added Component: Designator=C13(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22pF"; VariantName = "[No Variations]"
+Added Component: Designator=C17(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C19(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C20(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C21(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C22(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C23(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C24(CAP 1206/3216)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "MultiLayer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=D6(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=D12(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=D13(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=D14(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=D15(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=D16(LED-3mm(RED))
+Add component (AddParameter): Name = "Inflow"; Value = "7142"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Red, 3'mm"; VariantName = "[No Variations]"
+Added Component: Designator=DS2(7Seg-MPX4-30.2x14.1mm)
+Add component (AddParameter): Name = "Inflow"; Value = "Common Anode"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4Digit, Red"; VariantName = "[No Variations]"
+Added Component: Designator=IC1(SOIC127P600X175-16N)
+Add component (AddParameter): Name = "Author"; Value = "CERN DEM JLC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Bonding"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = "SOIC16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Type"; Value = "Standard"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeight"; Value = "1.75mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "CreateDate"; Value = "6/5/2012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "SN74HC595D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "HelpURL"; Value = "\\cern.ch\dfs\Applications\Altium\Datasheets\SN74HC595D.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "6/5/2012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "TEXAS INSTRUMENTS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "SN74HC595D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounted"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "SOIC 16, Pitch 1.27mm - Body 4x10mm, IPC Medium Density"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Description"; Value = "8-Bit Shift Register with 3-State Output Registers"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "SN74HC595D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pin Count"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PressFit"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Sense"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Socket"; Value = "No"; VariantName = "[No Variations]"
+Added Component: Designator=J5(HDR_THT_6M_2.54mm)
+Add component (AddParameter): Name = "Inflow"; Value = "7152"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Dip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "6x1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Vertical"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Header 6pin"; VariantName = "[No Variations]"
+Added Component: Designator=J13(HDR_THT_8F_2.54mm)
+Add component (AddParameter): Name = "Inflow"; Value = "8101"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Flat 8pin"; VariantName = "[No Variations]"
+Added Component: Designator=R15(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R"; VariantName = "[No Variations]"
+Added Component: Designator=R16(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R"; VariantName = "[No Variations]"
+Added Component: Designator=R17(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R"; VariantName = "[No Variations]"
+Added Component: Designator=R18(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R19(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "470R"; VariantName = "[No Variations]"
+Added Component: Designator=R20(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R21(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R22(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R23(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R24(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R34(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=S1(SW_PB_THT_4PIN_SPDT_6X6X7TS)
+Add component (AddParameter): Name = "Inflow"; Value = "6106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Up"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4'Pin"; VariantName = "[No Variations]"
+Added Component: Designator=S3(SW_PB_THT_4PIN_SPDT_6X6X7TS)
+Add component (AddParameter): Name = "Inflow"; Value = "6106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4'Pin"; VariantName = "[No Variations]"
+Added Component: Designator=S5(SW_PB_THT_4PIN_SPDT_6X6X7TS)
+Add component (AddParameter): Name = "Inflow"; Value = "6106"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4'Pin"; VariantName = "[No Variations]"
+Added Component: Designator=U1(QFG80_32)
+Add component (AddParameter): Name = "ASSEMBLY"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DESC"; Value = "512B EEPROM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DIST#"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF"; Value = "ATMEL/MICROCHIP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MANF_P#"; Value = "ATMEGA8L-8AU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM"; Value = "8KB, 1KB RAM, 8MHz, -40~85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PARAM2"; Value = "2.7~5.5V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PART#ALT"; Value = "ATmega8-48-88-168-328"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PRICE"; Value = "2.5$"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "VALUE"; Value = "ATMEGA8"; VariantName = "[No Variations]"
+Added Component: Designator=Y1(XTAL Small)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Dip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Quartz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "8MHz"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5Vin Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=5Vin Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C11-2
+Added Pin To Net: NetName=NetC12_1 Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=NetC13_1 Pin=C13-1
+Added Pin To Net: NetName=GND Pin=C13-2
+Added Pin To Net: NetName=5Vin Pin=C17-1
+Added Pin To Net: NetName=GND Pin=C17-2
+Added Pin To Net: NetName=NetC19_1 Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C19-2
+Added Pin To Net: NetName=NetC20_1 Pin=C20-1
+Added Pin To Net: NetName=NetC20_2 Pin=C20-2
+Added Pin To Net: NetName=NetC21_1 Pin=C21-1
+Added Pin To Net: NetName=GND Pin=C21-2
+Added Pin To Net: NetName=5Vin Pin=C22-1
+Added Pin To Net: NetName=GND Pin=C22-2
+Added Pin To Net: NetName=RST Pin=C23-1
+Added Pin To Net: NetName=GND Pin=C23-2
+Added Pin To Net: NetName=5Vin Pin=C24-1
+Added Pin To Net: NetName=GND Pin=C24-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D6-1
+Added Pin To Net: NetName=NetD6_2 Pin=D6-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D12-1
+Added Pin To Net: NetName=NetD12_2 Pin=D12-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D13-1
+Added Pin To Net: NetName=NetD13_2 Pin=D13-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D14-1
+Added Pin To Net: NetName=NetD14_2 Pin=D14-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D15-1
+Added Pin To Net: NetName=NetD15_2 Pin=D15-2
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=D16-1
+Added Pin To Net: NetName=NetD16_2 Pin=D16-2
+Added Pin To Net: NetName=E Pin=DS2-1
+Added Pin To Net: NetName=D Pin=DS2-2
+Added Pin To Net: NetName=C Pin=DS2-4
+Added Pin To Net: NetName=G Pin=DS2-5
+Added Pin To Net: NetName=NetDS2_6 Pin=DS2-6
+Added Pin To Net: NetName=B Pin=DS2-7
+Added Pin To Net: NetName=NetDS2_8 Pin=DS2-8
+Added Pin To Net: NetName=NetDS2_9 Pin=DS2-9
+Added Pin To Net: NetName=F Pin=DS2-10
+Added Pin To Net: NetName=A Pin=DS2-11
+Added Pin To Net: NetName=NetDS2_12 Pin=DS2-12
+Added Pin To Net: NetName=B Pin=IC1-1
+Added Pin To Net: NetName=C Pin=IC1-2
+Added Pin To Net: NetName=D Pin=IC1-3
+Added Pin To Net: NetName=E Pin=IC1-4
+Added Pin To Net: NetName=F Pin=IC1-5
+Added Pin To Net: NetName=G Pin=IC1-6
+Added Pin To Net: NetName=GND Pin=IC1-8
+Added Pin To Net: NetName=5Vin Pin=IC1-10
+Added Pin To Net: NetName=GND Pin=IC1-13
+Added Pin To Net: NetName=A Pin=IC1-15
+Added Pin To Net: NetName=5Vin Pin=IC1-16
+Added Pin To Net: NetName=RST Pin=J5-4
+Added Pin To Net: NetName=5Vin Pin=J5-5
+Added Pin To Net: NetName=GND Pin=J5-6
+Added Pin To Net: NetName=5Vin Pin=J13-1
+Added Pin To Net: NetName=GND Pin=J13-5
+Added Pin To Net: NetName=A_Dig1 Pin=R15-1
+Added Pin To Net: NetName=NetDS2_12 Pin=R15-2
+Added Pin To Net: NetName=A_Dig2 Pin=R16-1
+Added Pin To Net: NetName=NetDS2_9 Pin=R16-2
+Added Pin To Net: NetName=A_Dig3 Pin=R17-1
+Added Pin To Net: NetName=NetDS2_8 Pin=R17-2
+Added Pin To Net: NetName=5Vin Pin=R18-1
+Added Pin To Net: NetName=RST Pin=R18-2
+Added Pin To Net: NetName=A_Dig4 Pin=R19-1
+Added Pin To Net: NetName=NetDS2_6 Pin=R19-2
+Added Pin To Net: NetName=NetD12_2 Pin=R20-1
+Added Pin To Net: NetName=A Pin=R20-2
+Added Pin To Net: NetName=NetD13_2 Pin=R21-1
+Added Pin To Net: NetName=B Pin=R21-2
+Added Pin To Net: NetName=NetD14_2 Pin=R22-1
+Added Pin To Net: NetName=C Pin=R22-2
+Added Pin To Net: NetName=NetD15_2 Pin=R23-1
+Added Pin To Net: NetName=D Pin=R23-2
+Added Pin To Net: NetName=NetD16_2 Pin=R24-1
+Added Pin To Net: NetName=E Pin=R24-2
+Added Pin To Net: NetName=NetD6_2 Pin=R34-1
+Added Pin To Net: NetName=F Pin=R34-2
+Added Pin To Net: NetName=NetC19_1 Pin=S1-1
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=GND Pin=S1-3
+Added Pin To Net: NetName=NetC19_1 Pin=S1-4
+Added Pin To Net: NetName=NetC20_1 Pin=S3-1
+Added Pin To Net: NetName=GND Pin=S3-2
+Added Pin To Net: NetName=NetC20_2 Pin=S3-3
+Added Pin To Net: NetName=NetC20_1 Pin=S3-4
+Added Pin To Net: NetName=NetC21_1 Pin=S5-1
+Added Pin To Net: NetName=GND Pin=S5-2
+Added Pin To Net: NetName=GND Pin=S5-3
+Added Pin To Net: NetName=NetC21_1 Pin=S5-4
+Added Pin To Net: NetName=NetC19_1 Pin=U1-1
+Added Pin To Net: NetName=NetC20_1 Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=5Vin Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-5
+Added Pin To Net: NetName=5Vin Pin=U1-6
+Added Pin To Net: NetName=NetC13_1 Pin=U1-7
+Added Pin To Net: NetName=NetC12_1 Pin=U1-8
+Added Pin To Net: NetName=NetC21_1 Pin=U1-9
+Added Pin To Net: NetName=LEDs_Com_Anode Pin=U1-11
+Added Pin To Net: NetName=5Vin Pin=U1-18
+Added Pin To Net: NetName=5Vin Pin=U1-20
+Added Pin To Net: NetName=GND Pin=U1-21
+Added Pin To Net: NetName=A_Dig1 Pin=U1-27
+Added Pin To Net: NetName=A_Dig2 Pin=U1-28
+Added Pin To Net: NetName=RST Pin=U1-29
+Added Pin To Net: NetName=A_Dig3 Pin=U1-30
+Added Pin To Net: NetName=A_Dig4 Pin=U1-32
+Added Pin To Net: NetName=NetC12_1 Pin=Y1-1
+Added Pin To Net: NetName=NetC13_1 Pin=Y1-2
+Added Pin To Net: NetName=Over/Under_Relay Pin=J13-6
+Added Pin To Net: NetName=Over/Under_Relay Pin=U1-24
+Added Net: Name=Over/Under_Relay
+Added Pin To Net: NetName=OverTemp_Relay Pin=J13-8
+Added Pin To Net: NetName=OverTemp_Relay Pin=U1-26
+Added Net: Name=OverTemp_Relay
+Added Pin To Net: NetName=RCLK Pin=IC1-12
+Added Pin To Net: NetName=RCLK Pin=J5-1
+Added Pin To Net: NetName=RCLK Pin=U1-15
+Added Net: Name=RCLK
+Added Pin To Net: NetName=SER Pin=IC1-14
+Added Pin To Net: NetName=SER Pin=J5-3
+Added Pin To Net: NetName=SER Pin=U1-17
+Added Net: Name=SER
+Added Pin To Net: NetName=SRLK Pin=IC1-11
+Added Pin To Net: NetName=SRLK Pin=J5-2
+Added Pin To Net: NetName=SRLK Pin=U1-16
+Added Net: Name=SRLK
+Added Pin To Net: NetName=Unbalance_Relay Pin=J13-7
+Added Pin To Net: NetName=Unbalance_Relay Pin=U1-25
+Added Net: Name=Unbalance_Relay
+Added Pin To Net: NetName=Volt_L1 Pin=J13-2
+Added Pin To Net: NetName=Volt_L1 Pin=U1-23
+Added Net: Name=Volt_L1
+Added Pin To Net: NetName=Volt_L2 Pin=J13-3
+Added Pin To Net: NetName=Volt_L2 Pin=U1-19
+Added Net: Name=Volt_L2
+Added Pin To Net: NetName=Volt_L3 Pin=J13-4
+Added Pin To Net: NetName=Volt_L3 Pin=U1-22
+Added Net: Name=Volt_L3
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C10 100u
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C11 100u
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C12 22pF
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C13 22pF
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C17 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C19 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C20 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C21 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C22 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C23 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C24 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D6 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D12 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D13 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D14 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D15 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component D16 Red, 3'mm
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component DS2 4Digit, Red
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component IC1 SN74HC595D
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component J5 Header 6pin
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component J13 Flat 8pin
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R15 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R16 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R17 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R18 10K
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R19 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R20 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R21 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R22 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R23 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R24 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R34 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component S1 4'Pin
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component S3 4'Pin
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component S5 4'Pin
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component U1 ATMEGA8
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component Y1 8MHz
+Added Member To Class: ClassName=J13_Nets Member=Wire Over/Under_Relay
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Over/Under_Relay
+Added Member To Class: ClassName=U1_Nets Member=Wire Over/Under_Relay
+Added Member To Class: ClassName=J13_Nets Member=Wire OverTemp_Relay
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire OverTemp_Relay
+Added Member To Class: ClassName=U1_Nets Member=Wire OverTemp_Relay
+Added Member To Class: ClassName=IC1_Nets Member=Wire RCLK
+Added Member To Class: ClassName=J5_Nets Member=Wire RCLK
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire RCLK
+Added Member To Class: ClassName=U1_Nets Member=Wire RCLK
+Added Member To Class: ClassName=IC1_Nets Member=Wire SER
+Added Member To Class: ClassName=J5_Nets Member=Wire SER
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire SER
+Added Member To Class: ClassName=U1_Nets Member=Wire SER
+Added Member To Class: ClassName=IC1_Nets Member=Wire SRLK
+Added Member To Class: ClassName=J5_Nets Member=Wire SRLK
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire SRLK
+Added Member To Class: ClassName=U1_Nets Member=Wire SRLK
+Added Member To Class: ClassName=J13_Nets Member=Wire Unbalance_Relay
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Unbalance_Relay
+Added Member To Class: ClassName=U1_Nets Member=Wire Unbalance_Relay
+Added Member To Class: ClassName=J13_Nets Member=Wire Volt_L1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Volt_L1
+Added Member To Class: ClassName=U1_Nets Member=Wire Volt_L1
+Added Member To Class: ClassName=J13_Nets Member=Wire Volt_L2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Volt_L2
+Added Member To Class: ClassName=U1_Nets Member=Wire Volt_L2
+Added Member To Class: ClassName=J13_Nets Member=Wire Volt_L3
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Volt_L3
+Added Member To Class: ClassName=U1_Nets Member=Wire Volt_L3
+Added Room: Name=MCU_control_and_monitoring

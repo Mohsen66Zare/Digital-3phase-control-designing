@@ -1,0 +1,135 @@
+Removed Member From Class: ClassName=C10_Nets Member=5Vin
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC12_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC12_1
+Removed Member From Class: ClassName=Y1_Nets Member=NetC12_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC13_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC13_1
+Removed Member From Class: ClassName=Y1_Nets Member=NetC13_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC19_1
+Removed Member From Class: ClassName=S1_Nets Member=NetC19_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC19_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC20_1
+Removed Member From Class: ClassName=S3_Nets Member=NetC20_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC20_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC20_2
+Removed Member From Class: ClassName=S3_Nets Member=NetC20_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC21_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC21_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD12_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD13_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD14_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD15_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD16_2
+Removed Member From Class: ClassName=DS2_Nets Member=NetDS2_6
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS2_6
+Removed Member From Class: ClassName=DS2_Nets Member=NetDS2_8
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS2_8
+Removed Member From Class: ClassName=DS2_Nets Member=NetDS2_9
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS2_9
+Removed Member From Class: ClassName=DS2_Nets Member=NetDS2_12
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS2_12
+Change Component Designator: OldDesignator=C10 NewDesignator=C4
+Change Component Designator: OldDesignator=C12 NewDesignator=C5
+Change Component Designator: OldDesignator=C13 NewDesignator=C3
+Change Component Designator: OldDesignator=C17 NewDesignator=C6
+Change Component Designator: OldDesignator=C19 NewDesignator=C8
+Change Component Designator: OldDesignator=C20 NewDesignator=C9
+Change Component Designator: OldDesignator=C21 NewDesignator=C10
+Change Component Designator: OldDesignator=C22 NewDesignator=C2
+Change Component Designator: OldDesignator=C23 NewDesignator=C7
+Change Component Designator: OldDesignator=C24 NewDesignator=C1
+Change Component Designator: OldDesignator=D12 NewDesignator=D1
+Change Component Designator: OldDesignator=D13 NewDesignator=D2
+Change Component Designator: OldDesignator=D14 NewDesignator=D3
+Change Component Designator: OldDesignator=D15 NewDesignator=D4
+Change Component Designator: OldDesignator=D16 NewDesignator=D5
+Change Component Designator: OldDesignator=DS2 NewDesignator=DS1
+Change Component Designator: OldDesignator=J5 NewDesignator=J2
+Change Component Designator: OldDesignator=J13 NewDesignator=J1
+Change Component Designator: OldDesignator=R15 NewDesignator=R1
+Change Component Designator: OldDesignator=R16 NewDesignator=R2
+Change Component Designator: OldDesignator=R17 NewDesignator=R3
+Change Component Designator: OldDesignator=R18 NewDesignator=R11
+Change Component Designator: OldDesignator=R19 NewDesignator=R4
+Change Component Designator: OldDesignator=R20 NewDesignator=R5
+Change Component Designator: OldDesignator=R21 NewDesignator=R6
+Change Component Designator: OldDesignator=R22 NewDesignator=R7
+Change Component Designator: OldDesignator=R23 NewDesignator=R8
+Change Component Designator: OldDesignator=R24 NewDesignator=R9
+Change Component Designator: OldDesignator=R34 NewDesignator=R10
+Change Component Designator: OldDesignator=S3 NewDesignator=S2
+Change Component Designator: OldDesignator=S5 NewDesignator=S3
+Change Net Name : Old Net Name=NetC12_1 New Net Name=NetC5_1
+Change Net Name : Old Net Name=NetC13_1 New Net Name=NetC3_1
+Change Net Name : Old Net Name=NetC19_1 New Net Name=NetC8_1
+Change Net Name : Old Net Name=NetC20_1 New Net Name=NetC9_1
+Change Net Name : Old Net Name=NetC20_2 New Net Name=NetC9_2
+Change Net Name : Old Net Name=NetC21_1 New Net Name=NetC10_1
+Change Net Name : Old Net Name=NetD12_2 New Net Name=NetD1_2
+Change Net Name : Old Net Name=NetD13_2 New Net Name=NetD2_2
+Change Net Name : Old Net Name=NetD14_2 New Net Name=NetD3_2
+Change Net Name : Old Net Name=NetD15_2 New Net Name=NetD4_2
+Change Net Name : Old Net Name=NetD16_2 New Net Name=NetD5_2
+Change Net Name : Old Net Name=NetDS2_6 New Net Name=NetDS1_6
+Change Net Name : Old Net Name=NetDS2_8 New Net Name=NetDS1_8
+Change Net Name : Old Net Name=NetDS2_9 New Net Name=NetDS1_9
+Change Net Name : Old Net Name=NetDS2_12 New Net Name=NetDS1_12
+Change Class Name : Old Net Name=C23_Nets New Net Name=C7_Nets
+Change Class Name : Old Net Name=C24_Nets New Net Name=C4_Nets
+Change Class Name : Old Net Name=DS2_Nets New Net Name=DS1_Nets
+Change Class Name : Old Net Name=J5_Nets New Net Name=J2_Nets
+Change Class Name : Old Net Name=J13_Nets New Net Name=J1_Nets
+Change Class Name : Old Net Name=R18_Nets New Net Name=R11_Nets
+Change Class Name : Old Net Name=R34_Nets New Net Name=R10_Nets
+Added Class: Name=C1_Nets
+Added Class: Name=C2_Nets
+Added Class: Name=C3_Nets
+Added Class: Name=C5_Nets
+Added Class: Name=C6_Nets
+Added Class: Name=C8_Nets
+Added Class: Name=C9_Nets
+Added Class: Name=D1_Nets
+Added Class: Name=D2_Nets
+Added Class: Name=D3_Nets
+Added Class: Name=D4_Nets
+Added Class: Name=D5_Nets
+Added Class: Name=R1_Nets
+Added Class: Name=R2_Nets
+Added Class: Name=R3_Nets
+Added Class: Name=R4_Nets
+Added Class: Name=R5_Nets
+Added Class: Name=R6_Nets
+Added Class: Name=R7_Nets
+Added Class: Name=R8_Nets
+Added Class: Name=R9_Nets
+Added Class: Name=S2_Nets
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC3_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC3_1
+Added Member To Class: ClassName=Y1_Nets Member=Wire NetC3_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC5_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC5_1
+Added Member To Class: ClassName=Y1_Nets Member=Wire NetC5_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=S1_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC9_2
+Added Member To Class: ClassName=C10_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=S3_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetD1_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetD2_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetD3_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetD4_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetD5_2
+Added Member To Class: ClassName=DS1_Nets Member=Wire NetDS1_6
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetDS1_6
+Added Member To Class: ClassName=DS1_Nets Member=Wire NetDS1_8
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetDS1_8
+Added Member To Class: ClassName=DS1_Nets Member=Wire NetDS1_9
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetDS1_9
+Added Member To Class: ClassName=DS1_Nets Member=Wire NetDS1_12
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetDS1_12
+Added Room: Name=MCU_control_and_monitoring
