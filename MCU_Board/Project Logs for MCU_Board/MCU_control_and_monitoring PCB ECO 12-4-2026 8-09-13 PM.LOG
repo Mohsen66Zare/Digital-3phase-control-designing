@@ -1,0 +1,44 @@
+Removed Member From Class: ClassName=C10_Nets Member=NetC10_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC10_2
+Removed Member From Class: ClassName=S2_Nets Member=NetC10_2
+Removed Member From Class: ClassName=C8_Nets Member=NetC11_1
+Removed Member From Class: ClassName=C9_Nets Member=NetC11_1
+Removed Member From Class: ClassName=C10_Nets Member=NetC11_1
+Removed Member From Class: ClassName=S1_Nets Member=NetC11_1
+Removed Member From Class: ClassName=S2_Nets Member=NetC11_1
+Removed Member From Class: ClassName=Y1_Nets Member=NetC11_1
+Change component parameters: Designator = "S1" ("S1"); Footprint = "SW_PB_THT_4PIN_SPDT_6X6X7TS"; UniqueID = "\KFNXDBSS" ("\KFNXDBSS")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "6106"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4'Pin"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=S2-3
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C4 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C6 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C8 22pF
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C10 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component C11 100n
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R4 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R5 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R6 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R7 390R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R8 10K
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R9 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R11 470R
+Added Member To Class: ClassName=C10_Nets Member=Wire GND
+Added Member To Class: ClassName=C8_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=Y1_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=C9_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=S1_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=C10_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=S2_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC10_1
+Added Room: Name=MCU_control_and_monitoring

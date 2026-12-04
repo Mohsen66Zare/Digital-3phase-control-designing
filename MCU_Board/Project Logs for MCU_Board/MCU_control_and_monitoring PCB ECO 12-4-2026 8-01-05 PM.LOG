@@ -1,0 +1,281 @@
+Removed Pin From Net: NetName=B Pin=IC1-1
+Removed Pin From Net: NetName=C Pin=IC1-2
+Removed Pin From Net: NetName=D Pin=IC1-3
+Removed Pin From Net: NetName=E Pin=IC1-4
+Removed Pin From Net: NetName=F Pin=IC1-5
+Removed Pin From Net: NetName=G Pin=IC1-6
+Removed Pin From Net: NetName=A Pin=IC1-15
+Removed Pin From Net: NetName=A Pin=R5-2
+Removed Pin From Net: NetName=B Pin=R6-2
+Removed Pin From Net: NetName=C Pin=R7-2
+Removed Pin From Net: NetName=D Pin=R8-2
+Removed Pin From Net: NetName=E Pin=R9-2
+Removed Pin From Net: NetName=F Pin=R10-2
+Removed Pin From Net: NetName=NetC8_1 Pin=U1-1
+Removed Pin From Net: NetName=NetC9_1 Pin=U1-2
+Removed Pin From Net: NetName=NetC10_1 Pin=U1-9
+Removed Member From Class: ClassName=C11_Nets Member=5Vin
+Removed Member From Class: ClassName=IC1_Nets Member=A
+Removed Member From Class: ClassName=R5_Nets Member=A
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=A_Dig1
+Removed Member From Class: ClassName=R1_Nets Member=A_Dig1
+Removed Member From Class: ClassName=U1_Nets Member=A_Dig1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=A_Dig2
+Removed Member From Class: ClassName=R2_Nets Member=A_Dig2
+Removed Member From Class: ClassName=U1_Nets Member=A_Dig2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=A_Dig3
+Removed Member From Class: ClassName=R3_Nets Member=A_Dig3
+Removed Member From Class: ClassName=U1_Nets Member=A_Dig3
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=A_Dig4
+Removed Member From Class: ClassName=R4_Nets Member=A_Dig4
+Removed Member From Class: ClassName=U1_Nets Member=A_Dig4
+Removed Member From Class: ClassName=IC1_Nets Member=B
+Removed Member From Class: ClassName=R6_Nets Member=B
+Removed Member From Class: ClassName=IC1_Nets Member=C
+Removed Member From Class: ClassName=R7_Nets Member=C
+Removed Member From Class: ClassName=IC1_Nets Member=D
+Removed Member From Class: ClassName=IC1_Nets Member=E
+Removed Member From Class: ClassName=R9_Nets Member=E
+Removed Member From Class: ClassName=IC1_Nets Member=F
+Removed Member From Class: ClassName=R10_Nets Member=F
+Removed Member From Class: ClassName=IC1_Nets Member=G
+Removed Member From Class: ClassName=C10_Nets Member=GND
+Removed Member From Class: ClassName=D1_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=D2_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=D3_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=D4_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=D5_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=D6_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=U1_Nets Member=LEDs_Com_Anode
+Removed Member From Class: ClassName=C3_Nets Member=NetC3_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC3_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC3_1
+Removed Member From Class: ClassName=Y1_Nets Member=NetC3_1
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC5_1
+Removed Member From Class: ClassName=U1_Nets Member=NetC5_1
+Removed Member From Class: ClassName=Y1_Nets Member=NetC5_1
+Removed Member From Class: ClassName=S1_Nets Member=NetC8_1
+Removed Member From Class: ClassName=S2_Nets Member=NetC9_1
+Removed Member From Class: ClassName=C9_Nets Member=NetC9_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetC9_2
+Removed Member From Class: ClassName=S2_Nets Member=NetC9_2
+Removed Member From Class: ClassName=S3_Nets Member=NetC10_1
+Removed Member From Class: ClassName=D1_Nets Member=NetD1_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD1_2
+Removed Member From Class: ClassName=R5_Nets Member=NetD1_2
+Removed Member From Class: ClassName=D2_Nets Member=NetD2_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD2_2
+Removed Member From Class: ClassName=R6_Nets Member=NetD2_2
+Removed Member From Class: ClassName=D3_Nets Member=NetD3_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD3_2
+Removed Member From Class: ClassName=R7_Nets Member=NetD3_2
+Removed Member From Class: ClassName=D4_Nets Member=NetD4_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD4_2
+Removed Member From Class: ClassName=D5_Nets Member=NetD5_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD5_2
+Removed Member From Class: ClassName=R9_Nets Member=NetD5_2
+Removed Member From Class: ClassName=D6_Nets Member=NetD6_2
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetD6_2
+Removed Member From Class: ClassName=R10_Nets Member=NetD6_2
+Removed Member From Class: ClassName=R4_Nets Member=NetDS1_6
+Removed Member From Class: ClassName=R3_Nets Member=NetDS1_8
+Removed Member From Class: ClassName=R2_Nets Member=NetDS1_9
+Removed Member From Class: ClassName=R1_Nets Member=NetDS1_12
+Change Component Designator: OldDesignator=C1 NewDesignator=C4
+Change Component Designator: OldDesignator=C2 NewDesignator=C1
+Change Component Designator: OldDesignator=C3 NewDesignator=C7
+Change Component Designator: OldDesignator=C4 NewDesignator=C2
+Change Component Designator: OldDesignator=C5 NewDesignator=C8
+Change Component Designator: OldDesignator=C6 NewDesignator=C3
+Change Component Designator: OldDesignator=C7 NewDesignator=C6
+Change Component Designator: OldDesignator=C8 NewDesignator=C9
+Change Component Designator: OldDesignator=C9 NewDesignator=C10
+Change Component Designator: OldDesignator=C10 NewDesignator=C11
+Change Component Designator: OldDesignator=C11 NewDesignator=C5
+Change Component Designator: OldDesignator=R1 NewDesignator=R9
+Change Component Designator: OldDesignator=R2 NewDesignator=R10
+Change Component Designator: OldDesignator=R3 NewDesignator=R11
+Change Component Designator: OldDesignator=R4 NewDesignator=R12
+Change Component Designator: OldDesignator=R5 NewDesignator=R1
+Change Component Designator: OldDesignator=R6 NewDesignator=R2
+Change Component Designator: OldDesignator=R7 NewDesignator=R3
+Change Component Designator: OldDesignator=R8 NewDesignator=R4
+Change Component Designator: OldDesignator=R9 NewDesignator=R5
+Change Component Designator: OldDesignator=R10 NewDesignator=R6
+Change Component Designator: OldDesignator=R11 NewDesignator=R8
+Change component parameters: Designator = "DS1" ("DS1"); Footprint = "7Seg-MPX4-30.2x14.1mm"; UniqueID = "\LTJATYNB" ("\LTJATYNB")
+Change component parameters (AddParameter): Name = "Inflow"; Value = "Common Cathode"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Package?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4Digit, Red"; VariantName = "[No Variations]"
+Added Component: Designator=MS1(TO-92 Bent)
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-92"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "Rating?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "NT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "DS18B20"; VariantName = "[No Variations]"
+Added Component: Designator=R7(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "390R"; VariantName = "[No Variations]"
+Added Component: Designator=R13(RES 1206 (3216X08L))
+Add component (AddParameter): Name = "Inflow"; Value = "inflow?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rating"; Value = "0.25W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Validation"; Value = "Valid"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=A Pin=D1-1
+Added Pin To Net: NetName=B Pin=D2-1
+Added Pin To Net: NetName=C Pin=D3-1
+Added Pin To Net: NetName=D Pin=D4-1
+Added Pin To Net: NetName=E Pin=D5-1
+Added Pin To Net: NetName=F Pin=D6-1
+Added Pin To Net: NetName=GND Pin=MS1-1
+Added Pin To Net: NetName=5Vin Pin=MS1-3
+Added Pin To Net: NetName=A Pin=R1-1
+Added Pin To Net: NetName=B Pin=R2-1
+Added Pin To Net: NetName=C Pin=R3-1
+Added Pin To Net: NetName=D Pin=R4-1
+Added Pin To Net: NetName=E Pin=R5-1
+Added Pin To Net: NetName=F Pin=R6-1
+Added Pin To Net: NetName=G Pin=R7-1
+Added Pin To Net: NetName=5Vin Pin=R13-1
+Added Pin To Net: NetName=NetC9_1 Pin=U1-1
+Added Pin To Net: NetName=NetC10_1 Pin=U1-2
+Added Pin To Net: NetName=NetC8_1 Pin=U1-32
+Change Net Name : Old Net Name=A_Dig1 New Net Name=Dig1
+Change Net Name : Old Net Name=A_Dig2 New Net Name=Dig2
+Change Net Name : Old Net Name=A_Dig3 New Net Name=Dig3
+Change Net Name : Old Net Name=NetC3_1 New Net Name=NetC7_1
+Change Net Name : Old Net Name=NetC5_1 New Net Name=NetC8_1
+Change Net Name : Old Net Name=NetC8_1 New Net Name=NetC9_1
+Change Net Name : Old Net Name=NetC9_1 New Net Name=NetC10_1
+Change Net Name : Old Net Name=NetC9_2 New Net Name=NetC10_2
+Change Net Name : Old Net Name=NetC10_1 New Net Name=NetC11_1
+Added Pin To Net: NetName=Dig4 Pin=R12-1
+Added Pin To Net: NetName=Dig4 Pin=U1-31
+Added Net: Name=Dig4
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D1-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D2-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D3-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D4-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D5-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=D6-2
+Added Pin To Net: NetName=LEDs_Com_Cathode Pin=U1-11
+Added Net: Name=LEDs_Com_Cathode
+Added Pin To Net: NetName=NetIC1_1 Pin=IC1-1
+Added Pin To Net: NetName=NetIC1_1 Pin=R2-2
+Added Net: Name=NetIC1_1
+Added Pin To Net: NetName=NetIC1_2 Pin=IC1-2
+Added Pin To Net: NetName=NetIC1_2 Pin=R3-2
+Added Net: Name=NetIC1_2
+Added Pin To Net: NetName=NetIC1_3 Pin=IC1-3
+Added Pin To Net: NetName=NetIC1_3 Pin=R4-2
+Added Net: Name=NetIC1_3
+Added Pin To Net: NetName=NetIC1_4 Pin=IC1-4
+Added Pin To Net: NetName=NetIC1_4 Pin=R5-2
+Added Net: Name=NetIC1_4
+Added Pin To Net: NetName=NetIC1_5 Pin=IC1-5
+Added Pin To Net: NetName=NetIC1_5 Pin=R6-2
+Added Net: Name=NetIC1_5
+Added Pin To Net: NetName=NetIC1_6 Pin=IC1-6
+Added Pin To Net: NetName=NetIC1_6 Pin=R7-2
+Added Net: Name=NetIC1_6
+Added Pin To Net: NetName=NetIC1_15 Pin=IC1-15
+Added Pin To Net: NetName=NetIC1_15 Pin=R1-2
+Added Net: Name=NetIC1_15
+Added Pin To Net: NetName=Temp_Sensor Pin=MS1-2
+Added Pin To Net: NetName=Temp_Sensor Pin=R13-2
+Added Pin To Net: NetName=Temp_Sensor Pin=U1-9
+Added Net: Name=Temp_Sensor
+Change Class Name : Old Net Name=C6_Nets New Net Name=C5_Nets
+Change Class Name : Old Net Name=C7_Nets New Net Name=C6_Nets
+Change Class Name : Old Net Name=R11_Nets New Net Name=R8_Nets
+Added Class: Name=C7_Nets
+Added Class: Name=MS1_Nets
+Added Class: Name=R11_Nets
+Added Class: Name=R12_Nets
+Added Class: Name=R13_Nets
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component MS1 DS18B20
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R12 470R
+Added Member To Class: ClassName=MCU_control_and_monitoring Member=Component R13 4.7K
+Added Member To Class: ClassName=C3_Nets Member=Wire 5Vin
+Added Member To Class: ClassName=D1_Nets Member=Wire A
+Added Member To Class: ClassName=R1_Nets Member=Wire A
+Added Member To Class: ClassName=D2_Nets Member=Wire B
+Added Member To Class: ClassName=R2_Nets Member=Wire B
+Added Member To Class: ClassName=D3_Nets Member=Wire C
+Added Member To Class: ClassName=R3_Nets Member=Wire C
+Added Member To Class: ClassName=D4_Nets Member=Wire D
+Added Member To Class: ClassName=R4_Nets Member=Wire D
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Dig1
+Added Member To Class: ClassName=R9_Nets Member=Wire Dig1
+Added Member To Class: ClassName=U1_Nets Member=Wire Dig1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Dig2
+Added Member To Class: ClassName=R10_Nets Member=Wire Dig2
+Added Member To Class: ClassName=U1_Nets Member=Wire Dig2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Dig3
+Added Member To Class: ClassName=U1_Nets Member=Wire Dig3
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Dig4
+Added Member To Class: ClassName=U1_Nets Member=Wire Dig4
+Added Member To Class: ClassName=D5_Nets Member=Wire E
+Added Member To Class: ClassName=R5_Nets Member=Wire E
+Added Member To Class: ClassName=D6_Nets Member=Wire F
+Added Member To Class: ClassName=R6_Nets Member=Wire F
+Added Member To Class: ClassName=R7_Nets Member=Wire G
+Added Member To Class: ClassName=C9_Nets Member=Wire GND
+Added Member To Class: ClassName=D1_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=D2_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=D3_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=D4_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=D5_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=D6_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=U1_Nets Member=Wire LEDs_Com_Cathode
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC7_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC7_1
+Added Member To Class: ClassName=Y1_Nets Member=Wire NetC7_1
+Added Member To Class: ClassName=Y1_Nets Member=Wire NetC8_1
+Added Member To Class: ClassName=S1_Nets Member=Wire NetC9_1
+Added Member To Class: ClassName=S2_Nets Member=Wire NetC10_1
+Added Member To Class: ClassName=C10_Nets Member=Wire NetC10_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC10_2
+Added Member To Class: ClassName=S2_Nets Member=Wire NetC10_2
+Added Member To Class: ClassName=C11_Nets Member=Wire NetC11_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetC11_1
+Added Member To Class: ClassName=S3_Nets Member=Wire NetC11_1
+Added Member To Class: ClassName=U1_Nets Member=Wire NetC11_1
+Added Member To Class: ClassName=R10_Nets Member=Wire NetDS1_9
+Added Member To Class: ClassName=R9_Nets Member=Wire NetDS1_12
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_1
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_1
+Added Member To Class: ClassName=R2_Nets Member=Wire NetIC1_1
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_2
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_2
+Added Member To Class: ClassName=R3_Nets Member=Wire NetIC1_2
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_3
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_3
+Added Member To Class: ClassName=R4_Nets Member=Wire NetIC1_3
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_4
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_4
+Added Member To Class: ClassName=R5_Nets Member=Wire NetIC1_4
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_5
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_5
+Added Member To Class: ClassName=R6_Nets Member=Wire NetIC1_5
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_6
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_6
+Added Member To Class: ClassName=R7_Nets Member=Wire NetIC1_6
+Added Member To Class: ClassName=IC1_Nets Member=Wire NetIC1_15
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire NetIC1_15
+Added Member To Class: ClassName=R1_Nets Member=Wire NetIC1_15
+Added Member To Class: ClassName=MCU_control_and_monitoring_Nets Member=Wire Temp_Sensor
+Added Member To Class: ClassName=U1_Nets Member=Wire Temp_Sensor
+Added Room: Name=MCU_control_and_monitoring

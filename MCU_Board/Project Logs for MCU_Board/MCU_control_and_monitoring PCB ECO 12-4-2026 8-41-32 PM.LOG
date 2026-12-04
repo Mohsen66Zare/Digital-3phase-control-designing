@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=Dig1 Pin=R9-1
+Removed Pin From Net: NetName=Dig2 Pin=R10-1
+Removed Pin From Net: NetName=Dig3 Pin=R11-1
+Removed Pin From Net: NetName=Dig4 Pin=R12-1
+Removed Member From Class: ClassName=MCU_control_and_monitoring Member=R9
+Removed Member From Class: ClassName=MCU_control_and_monitoring Member=R10
+Removed Member From Class: ClassName=MCU_control_and_monitoring Member=R11
+Removed Member From Class: ClassName=MCU_control_and_monitoring Member=R12
+Removed Member From Class: ClassName=DS1_Nets Member=NetDS1_6
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS1_6
+Removed Member From Class: ClassName=DS1_Nets Member=NetDS1_8
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS1_8
+Removed Member From Class: ClassName=DS1_Nets Member=NetDS1_9
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS1_9
+Removed Member From Class: ClassName=DS1_Nets Member=NetDS1_12
+Removed Member From Class: ClassName=MCU_control_and_monitoring_Nets Member=NetDS1_12
+Added Pin To Net: NetName=Dig4 Pin=DS1-6
+Added Pin To Net: NetName=Dig3 Pin=DS1-8
+Added Pin To Net: NetName=Dig2 Pin=DS1-9
+Added Pin To Net: NetName=Dig1 Pin=DS1-12
+Added Member To Class: ClassName=DS1_Nets Member=Wire Dig1
+Added Member To Class: ClassName=DS1_Nets Member=Wire Dig2
+Added Member To Class: ClassName=DS1_Nets Member=Wire Dig3
+Added Member To Class: ClassName=DS1_Nets Member=Wire Dig4
+Added Room: Name=MCU_control_and_monitoring
